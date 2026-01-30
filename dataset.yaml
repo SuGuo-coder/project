@@ -1,0 +1,8 @@
+# dataset.yaml
+path: ./dataset
+train: images/train
+val: images/valid
+
+nc: 2  # 两类：fire + smoke
+
+names: ['fire', 'smoke']  # 顺序必须和标注一致！

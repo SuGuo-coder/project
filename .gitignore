@@ -1,0 +1,37 @@
+# 忽略训练集和验证集目录（及其所有内容）
+dataset
+
+
+# 忽略 Python 缓存文件
+__pycache__/
+
+# 忽略虚拟环境
+venv/
+ENV/
+
+# 忽略构建输出
+dist/
+build/
+
+# 忽略上传文件夹（如果不需要版本控制）
+uploads/
+
+# 忽略 IDE 或编辑器生成的临时文件
+.idea/
+.vscode/
+*.swp
+*.swo
+*.log
+
+# 忽略数据集中的图像缓存（可选）
+dataset/images/*.cache
+
+# 如果你使用的是 YOLOv5/v8 等框架，可能还需要忽略权重文件
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# 忽略日志和临时文件
+*.log
+*.tmp
